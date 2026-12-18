@@ -14,8 +14,20 @@ export type Repo = {
  *  descriptions stay strictly within what the repo name/description imply. */
 const CURATED: Record<
   string,
-  { areaOfFocus: string; blurb: string; features?: string[] }
+  { areaOfFocus: string; blurb: string; features?: string[]; title?: string }
 > = {
+  touch: {
+    title: "Touch · لمسة",
+    areaOfFocus: "Product · Next.js · Prisma",
+    blurb:
+      "A booking marketplace for beauty providers — salons, spas and independent stylists — where a customer finds a place, books, and pays on site.",
+    features: [
+      "Three sides in one codebase: the customer app, the provider console and the platform admin",
+      "Arabic-first and RTL, with a full English mode and light and dark themes",
+      "Bookings that finish on WhatsApp, loyalty stamp cards, a product shop and cash-on-delivery orders",
+      "Postgres with Prisma, server actions instead of a hand-written API layer, installable as a PWA",
+    ],
+  },
   "MagicStamp-Loyalty": {
     areaOfFocus: "Mobile E2E · Appium",
     blurb:
@@ -128,6 +140,7 @@ export async function getRepositories(): Promise<Repo[]> {
 }
 
 export type ProjectMeta = Repo & {
+  title: string;
   blurb: string;
   areaOfFocus: string;
   features: string[];
@@ -224,6 +237,7 @@ export async function getProjects(): Promise<ProjectMeta[]> {
       forks: 0,
       stars: 0,
       isFork: false,
+      title: c.title ?? name,
       blurb: c.blurb,
       areaOfFocus: c.areaOfFocus,
       features: c.features ?? [],
@@ -232,6 +246,7 @@ export async function getProjects(): Promise<ProjectMeta[]> {
   }
   return repos.map((r) => ({
     ...r,
+    title: CURATED[r.name]?.title ?? r.name,
     blurb: CURATED[r.name]?.blurb ?? r.description ?? "",
     areaOfFocus: CURATED[r.name]?.areaOfFocus ?? (r.language ? `${r.language}` : "Testing"),
     features: CURATED[r.name]?.features ?? [],

@@ -7,6 +7,14 @@ import type { ProjectMeta } from "@/lib/github";
 
 /** Per-project diagram layers (top = tests, bottom = system under test). */
 const DIAGRAMS: Record<string, { layers: string[]; caption: string }> = {
+  touch: {
+    layers: [
+      "Customer app · provider console · platform admin",
+      "Server actions and Prisma queries",
+      "PostgreSQL (Supabase)",
+    ],
+    caption: "One codebase, three sides",
+  },
   "MagicStamp-Loyalty": {
     layers: [
       "E2E journey suites — loyalty stamp & reward flows",
