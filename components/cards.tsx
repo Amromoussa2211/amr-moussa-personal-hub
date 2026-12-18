@@ -74,7 +74,7 @@ export function ProjectCard({ p }: { p: ProjectMeta }) {
         {p.language && <span className="text-[12px] text-faint">{p.language}</span>}
       </div>
       <h3 className="font-mono text-sm font-medium text-ink transition-colors group-hover:text-accent-ink">
-        {p.name}
+        {p.title}
       </h3>
       <p className="text-[13px] leading-relaxed text-muted line-clamp-3">{p.blurb}</p>
       <div className="mt-auto flex items-center gap-3 pt-2 text-[12px] text-faint">

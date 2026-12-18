@@ -4,7 +4,9 @@ import { notFound } from "next/navigation";
 
 import { LanguageChart } from "@/components/language-chart";
 import { ProjectDiagram } from "@/components/project-diagram";
+import { ProjectScreens } from "@/components/project-screens";
 import { getProjects, getRepoDetail } from "@/lib/github";
+import { PROJECT_LIVE, PROJECT_SCREENS, PROJECT_STRUCTURE_NOTE } from "@/lib/project-extras";
 import { formatDate } from "@/lib/format";
 
 export const revalidate = 86400; // detail stats cached per page for a day
@@ -20,7 +22,7 @@ export async function generateMetadata({
   const project = projects.find((p) => p.name === decoded);
   if (!project) return { title: "Project not found" };
   return {
-    title: `Project: ${project.name}`,
+    title: `Project: ${project.title}`,
     description: project.blurb || project.description || undefined,
     alternates: { canonical: `/projects/${project.name}` },
   };
@@ -52,6 +54,9 @@ export default async function ProjectPage({
 
   const detail = await getRepoDetail(project.name);
   const languageCount = detail.languages ? Object.keys(detail.languages).length : null;
+  const live = PROJECT_LIVE[project.name];
+  const screens = PROJECT_SCREENS[project.name];
+  const structureNote = PROJECT_STRUCTURE_NOTE[project.name];
 
   return (
     <div className="mx-auto max-w-3xl px-5 pt-10">
@@ -59,7 +64,7 @@ export default async function ProjectPage({
       <nav aria-label="Breadcrumb" className="text-[12px] text-faint">
         <Link href="/projects" className="hover:text-ink">Projects</Link>
         <span className="mx-1.5">/</span>
-        <span className="text-muted">{project.name}</span>
+        <span className="text-muted">{project.title}</span>
       </nav>
 
       {/* Header */}
@@ -80,7 +85,7 @@ export default async function ProjectPage({
           )}
         </div>
         <h1 className="mt-4 font-mono text-2xl font-semibold tracking-tight text-ink sm:text-3xl">
-          {project.name}
+          {project.title}
         </h1>
         <p className="mt-3 max-w-2xl text-[15px] leading-relaxed text-ink-soft">
           {project.blurb || project.description}
@@ -92,6 +97,16 @@ export default async function ProjectPage({
           </blockquote>
         )}
       </header>
+
+      {/* Screens from the running product */}
+      {screens && (
+        <section className="pt-10">
+          <h2 className="mb-4 font-display text-sm font-semibold uppercase tracking-[0.16em] text-faint">
+            Screens
+          </h2>
+          <ProjectScreens screens={screens.screens} note={screens.note} />
+        </section>
+      )}
 
       {/* By the numbers — live GitHub statistics */}
       <section className="pt-10">
@@ -151,8 +166,8 @@ export default async function ProjectPage({
         </h2>
         <ProjectDiagram p={project} />
         <p className="mt-4 text-center text-[12px] text-muted">
-          Derived from the public repository setup — layered top-down from test suites to the
-          system under test.
+          {structureNote ??
+            "Derived from the public repository setup — layered top-down from test suites to the system under test."}
         </p>
       </section>
 
@@ -177,19 +192,36 @@ export default async function ProjectPage({
       <section className="pb-4 pt-12">
         <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-hairline bg-accent-soft px-6 py-5">
           <p className="text-sm text-ink-soft">
-            The complete source code lives in the public repository.
+            {live
+              ? "The app is live, and the complete source code is in the public repository."
+              : "The complete source code lives in the public repository."}
           </p>
-          <a
-            href={project.htmlUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 rounded-full bg-ink px-4 py-2 text-[13px] font-medium text-paper transition-opacity hover:opacity-85"
-          >
-            View source on GitHub
-            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden>
-              <path d="M7 17 17 7m0 0H8m9 0v9" strokeLinecap="round" strokeLinejoin="round" />
-            </svg>
-          </a>
+          <div className="flex flex-wrap items-center gap-2">
+            {live && (
+              <a
+                href={live.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded-full border border-accent/50 px-4 py-2 text-[13px] font-medium text-ink transition-colors hover:border-accent"
+              >
+                {live.label}
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden>
+                  <path d="M7 17 17 7m0 0H8m9 0v9" strokeLinecap="round" strokeLinejoin="round" />
+                </svg>
+              </a>
+            )}
+            <a
+              href={project.htmlUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 rounded-full bg-ink px-4 py-2 text-[13px] font-medium text-paper transition-opacity hover:opacity-85"
+            >
+              View source on GitHub
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden>
+                <path d="M7 17 17 7m0 0H8m9 0v9" strokeLinecap="round" strokeLinejoin="round" />
+              </svg>
+            </a>
+          </div>
         </div>
       </section>
     </div>
