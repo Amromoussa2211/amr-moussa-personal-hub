@@ -298,3 +298,21 @@ html.js [data-reveal].revealed {
     animation: none;
   }
 }
+
+/* ------------------------------------------------------------------ */
+/* Project screens — a light and a dark capture of the same screen.     */
+/* The class on <html> decides which one shows, so the first paint is   */
+/* right and the theme toggle switches them without a reload.           */
+/* ------------------------------------------------------------------ */
+
+.screen-dark {
+  display: none;
+}
+
+.dark .screen-light {
+  display: none;
+}
+
+.dark .screen-dark {
+  display: block;
+}
