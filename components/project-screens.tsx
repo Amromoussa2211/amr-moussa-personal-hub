@@ -22,8 +22,18 @@ export function ProjectScreens({
                 width={s.width}
                 height={s.height}
                 sizes="(min-width: 640px) 320px, 90vw"
-                className="h-auto w-full"
+                className={`${s.darkSrc ? "screen-light " : ""}h-auto w-full`}
               />
+              {s.darkSrc && (
+                <Image
+                  src={s.darkSrc}
+                  alt={s.darkAlt ?? s.alt}
+                  width={s.width}
+                  height={s.height}
+                  sizes="(min-width: 640px) 320px, 90vw"
+                  className="screen-dark h-auto w-full"
+                />
+              )}
             </div>
             <p className="px-1 pb-1 pt-3 text-[12px] leading-relaxed text-muted">{s.caption}</p>
           </div>
