@@ -3,6 +3,7 @@ import Link from "next/link";
 
 import { ArticleCard, ProjectCard, TiltItem } from "@/components/cards";
 import { SocialButtons } from "@/components/footer";
+import { Experience } from "@/components/experience";
 import { HeroTestRun } from "@/components/hero-test-run";
 import { ProductionBanner } from "@/components/production/banner";
 import { getArticleMetas, getTiltMetas } from "@/lib/content";
@@ -68,8 +69,9 @@ export default async function HomePage() {
               <span className="text-accent-ink italic">Exploring AI.</span>
             </h1>
             <p className="mt-5 max-w-xl text-[15px] leading-relaxed text-muted">
-              I&apos;m Amr — a test automation architect with 13+ years in QA across FinTech, ERP,
-              retail, entertainment, and health & fitness. I write original, deeply practical
+              I&apos;m Amr — a test automation architect with 14+ years in QA across FinTech, ERP,
+              retail, entertainment, and health & fitness. Currently QA and automation engineer at
+              Park Technology in London, and co-founder of Touch. I write original, deeply practical
               articles about Playwright, Python, performance testing, and AI-powered QA — from real
               projects, not textbook versions.
             </p>
@@ -235,13 +237,15 @@ export default async function HomePage() {
           Professional experience
         </h2>
         <div className="mt-6 rounded-2xl border border-hairline bg-surface p-6 sm:p-8">
-          <p className="font-display text-lg font-semibold text-ink">13+ years in Quality Engineering</p>
+          <p className="font-display text-lg font-semibold text-ink">14+ years in Quality Engineering</p>
           <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">
             Senior QA Engineer and Test Automation Lead. Industry experience spanning FinTech, ERP,
             retail, entertainment, and health &amp; fitness — across web, mobile, API, and
-            microservices testing. Individual roles and dates are managed through the editorial
-            dashboard and published only after verification.
+            microservices testing. Currently at Park Technology, and co-founder of Touch.
           </p>
+          <div className="mt-6">
+            <Experience />
+          </div>
         </div>
       </section>
 
