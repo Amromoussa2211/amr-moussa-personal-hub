@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 
+import { Experience } from "@/components/experience";
 import { PhotoGallery } from "@/components/photo-gallery";
 import { SocialButtons } from "@/components/footer";
 
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Amr Moussa — Senior QA Engineer and Test Automation Lead with 13+ years across FinTech, ERP, retail, entertainment, and health & fitness.",
+    "Amr Moussa — Senior QA Engineer and Test Automation Lead with 14+ years across FinTech, ERP, retail, entertainment, and health & fitness.",
 };
 
 const STACK = [
@@ -28,8 +29,15 @@ export default function AboutPage() {
       <div className="mt-8 space-y-5 border-b border-hairline pb-10 text-[15px] leading-relaxed text-ink-soft">
         <p>
           I&apos;m Amr Moussa — Senior QA Engineer and Test Automation Lead with{" "}
-          <strong className="text-ink">13+ years of QA experience</strong> across FinTech, ERP,
+          <strong className="text-ink">14+ years of QA experience</strong> across FinTech, ERP,
           retail, entertainment, and health &amp; fitness products.
+        </p>
+        <p>
+          Today I&apos;m a QA and automation engineer at <strong className="text-ink">Park Technology</strong>{" "}
+          in London, looking after quality for two products: Magic Stamp, a loyalty and rewards
+          platform, and Mawared, a Saudi domestic-worker hiring platform. I&apos;m also co-founder of{" "}
+          <strong className="text-ink">Touch</strong>, a women-focused marketplace for nearby salons,
+          spas and home-visit stylists, built as a web PWA.
         </p>
         <p>
           I&apos;ve spent most of that career where automated testing meets architecture: designing
@@ -82,6 +90,16 @@ export default function AboutPage() {
         </p>
         <SocialButtons size="lg" />
       </div>
+
+      <section className="pt-10">
+        <h2 className="mb-6 font-display text-sm font-semibold uppercase tracking-[0.16em] text-faint">
+          Experience
+        </h2>
+        <Experience />
+        <p className="mt-4 text-[12.5px] leading-relaxed text-muted">
+          Roles and dates are published only after verification.
+        </p>
+      </section>
 
       <h2 className="mb-6 pt-10 font-display text-sm font-semibold uppercase tracking-[0.16em] text-faint">
         Toolbox
