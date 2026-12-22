@@ -96,9 +96,6 @@ export default function AboutPage() {
           Experience
         </h2>
         <Experience />
-        <p className="mt-4 text-[12.5px] leading-relaxed text-muted">
-          Roles and dates are published only after verification.
-        </p>
       </section>
 
       <h2 className="mb-6 pt-10 font-display text-sm font-semibold uppercase tracking-[0.16em] text-faint">
