@@ -11,6 +11,7 @@ const PRIMARY = [
   { href: "/til", label: "TIL" },
   { href: "/playground", label: "Playground" },
   { href: "/lesson", label: "Lesson" },
+  { href: "/magic-code", label: "Magic Code" },
   { href: "/about", label: "About" },
   { href: "/contact", label: "Contact" },
 ];
