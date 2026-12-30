@@ -1,0 +1,344 @@
+{
+  "ui": {
+    "name": "Amr Moussa",
+    "subtitle": "Answers from his CV and projects",
+    "greeting": "Hey, ask me anything about Amr's work.",
+    "placeholder": "Ask anything…",
+    "privacy": "No personal details are shared",
+    "launcher": "Ask about Amr",
+    "openLabel": "Open the assistant",
+    "closeLabel": "Close the assistant",
+    "sendLabel": "Send",
+    "switchLabel": "Switch to Arabic",
+    "you": "You"
+  },
+  "startChips": [
+    "currentRole",
+    "projects",
+    "cv",
+    "contact"
+  ],
+  "fallback": {
+    "answer": "I don't have an answer for that one, but Amr will answer you himself.",
+    "chips": [
+      "contact",
+      "cv"
+    ]
+  },
+  "refusal": {
+    "answer": "I don't share personal details like that, but Amr will answer you himself.",
+    "chips": [
+      "contact",
+      "cv"
+    ],
+    "keywords": [
+      "age",
+      "old",
+      "how old",
+      "born",
+      "birthday",
+      "birth date",
+      "address",
+      "where does he live",
+      "where he lives",
+      "home address",
+      "phone",
+      "phone number",
+      "mobile",
+      "whatsapp",
+      "number",
+      "salary",
+      "pay",
+      "how much does he earn",
+      "earn",
+      "day rate",
+      "money",
+      "married",
+      "marriage",
+      "wife",
+      "single",
+      "marital",
+      "kids",
+      "children",
+      "job hunting",
+      "looking for a job",
+      "open to work",
+      "available for work",
+      "hiring"
+    ]
+  },
+  "entries": [
+    {
+      "id": "currentRole",
+      "label": "What he does now",
+      "questions": [
+        "What's he working on right now?",
+        "What does he do?",
+        "What is his current role?"
+      ],
+      "keywords": [
+        "what does he do",
+        "current role",
+        "current job",
+        "working on",
+        "right now",
+        "now",
+        "role",
+        "job",
+        "work",
+        "works",
+        "position",
+        "park",
+        "park technology",
+        "day to day"
+      ],
+      "answer": "He runs QA and automation for two products at Park Technology, and co-founded Touch.",
+      "card": {
+        "eyebrow": "Current role",
+        "title": "Park Technology",
+        "meta": "Magic Stamp and Mawared · London, remote",
+        "action": "See full experience",
+        "href": "/about"
+      },
+      "chips": [
+        "touch",
+        "cv"
+      ]
+    },
+    {
+      "id": "touch",
+      "label": "What is Touch?",
+      "questions": [
+        "What is Touch?"
+      ],
+      "keywords": [
+        "touch",
+        "what is touch",
+        "his product",
+        "crm",
+        "startup",
+        "co-founder",
+        "cofounder",
+        "founder"
+      ],
+      "answer": "Touch is a product he co-founded. The projects page has the write-up.",
+      "card": {
+        "eyebrow": "Project",
+        "title": "Touch",
+        "meta": "Co-founded product",
+        "action": "See it on Projects",
+        "href": "/projects"
+      },
+      "chips": [
+        "projects",
+        "contact"
+      ]
+    },
+    {
+      "id": "harness",
+      "label": "The harness",
+      "questions": [
+        "What is the harness?"
+      ],
+      "keywords": [
+        "harness",
+        "agent",
+        "tool runs",
+        "python",
+        "automation framework",
+        "his tooling"
+      ],
+      "answer": "It is his Python tooling for driving automated agent and tool runs.",
+      "card": {
+        "eyebrow": "Project",
+        "title": "harness",
+        "meta": "Python harness for automated agent and tool runs",
+        "action": "See it on Projects",
+        "href": "/projects"
+      },
+      "chips": [
+        "stack",
+        "projects"
+      ]
+    },
+    {
+      "id": "stack",
+      "label": "His stack",
+      "questions": [
+        "What's his stack?"
+      ],
+      "keywords": [
+        "stack",
+        "tools",
+        "skills",
+        "playwright",
+        "appium",
+        "webdriverio",
+        "selenium",
+        "api testing",
+        "performance",
+        "tech",
+        "technologies",
+        "framework"
+      ],
+      "answer": "Playwright, Appium and WebdriverIO, plus API, performance and AI-assisted testing.",
+      "card": {
+        "eyebrow": "Stack",
+        "title": "Playwright · Appium · WebdriverIO",
+        "meta": "API and performance testing, AI-assisted QA",
+        "action": "Read the articles",
+        "href": "/articles"
+      },
+      "chips": [
+        "experience",
+        "articles"
+      ]
+    },
+    {
+      "id": "experience",
+      "label": "Experience",
+      "questions": [
+        "How much experience does he have?"
+      ],
+      "keywords": [
+        "experience",
+        "years",
+        "senior",
+        "seniority",
+        "background",
+        "career",
+        "history",
+        "how long",
+        "14"
+      ],
+      "answer": "14+ years in QA across FinTech, ERP, retail, entertainment, and health and fitness.",
+      "card": {
+        "eyebrow": "Experience",
+        "title": "14+ years in QA",
+        "meta": "FinTech · ERP · retail · entertainment · health",
+        "action": "More on About",
+        "href": "/about"
+      },
+      "chips": [
+        "currentRole",
+        "cv"
+      ]
+    },
+    {
+      "id": "articles",
+      "label": "Articles",
+      "questions": [
+        "What does he write about?"
+      ],
+      "keywords": [
+        "articles",
+        "writes",
+        "writing",
+        "blog",
+        "posts",
+        "read",
+        "published",
+        "topics"
+      ],
+      "answer": "Practical writing on Playwright, performance testing and AI-powered QA.",
+      "card": {
+        "eyebrow": "Writing",
+        "title": "Articles",
+        "meta": "Playwright · performance · AI-powered QA",
+        "action": "Read the articles",
+        "href": "/articles"
+      },
+      "chips": [
+        "stack",
+        "projects"
+      ]
+    },
+    {
+      "id": "projects",
+      "label": "Projects",
+      "questions": [
+        "What has he built?"
+      ],
+      "keywords": [
+        "projects",
+        "built",
+        "build",
+        "side project",
+        "portfolio",
+        "work samples",
+        "demos"
+      ],
+      "answer": "Touch, the harness, this site, and a few production tools.",
+      "card": {
+        "eyebrow": "Projects",
+        "title": "Things he has built",
+        "meta": "Touch · harness · this site · production tools",
+        "action": "See all projects",
+        "href": "/projects"
+      },
+      "chips": [
+        "touch",
+        "harness"
+      ]
+    },
+    {
+      "id": "cv",
+      "label": "CV",
+      "questions": [
+        "Can I see his CV?"
+      ],
+      "keywords": [
+        "cv",
+        "resume",
+        "curriculum",
+        "download",
+        "pdf",
+        "hire",
+        "recruiter"
+      ],
+      "answer": "His CV is one click away.",
+      "card": {
+        "eyebrow": "CV",
+        "title": "Amr Moussa — CV",
+        "meta": "Experience, stack and projects in one file",
+        "action": "Open the CV",
+        "href": "@cvUrl"
+      },
+      "chips": [
+        "contact",
+        "experience"
+      ]
+    },
+    {
+      "id": "contact",
+      "label": "Contact",
+      "questions": [
+        "How do I reach him?"
+      ],
+      "keywords": [
+        "contact",
+        "email",
+        "reach",
+        "talk",
+        "message",
+        "get in touch",
+        "call",
+        "hire",
+        "available"
+      ],
+      "answer": "The contact page has his email and phone.",
+      "card": {
+        "eyebrow": "Contact",
+        "title": "Get in touch",
+        "meta": "Email and phone on the contact page",
+        "action": "Open contact",
+        "href": "/contact"
+      },
+      "chips": [
+        "cv",
+        "currentRole"
+      ]
+    }
+  ],
+  "cvUrl": "https://drive.google.com/file/d/1tYidBkG-r6pVhq93B59tzfQmNzZ2JqVI/view"
+}

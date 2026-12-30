@@ -1,0 +1,323 @@
+{
+  "ui": {
+    "name": "عمرو موسى",
+    "subtitle": "من الـCV والمشاريع",
+    "greeting": "أهلاً، اسألني أي حاجة عن شغل عمرو.",
+    "placeholder": "اكتب سؤالك…",
+    "privacy": "مفيش تفاصيل شخصية بتتشارك",
+    "launcher": "اسأل عن عمرو",
+    "openLabel": "افتح المساعد",
+    "closeLabel": "اقفل المساعد",
+    "sendLabel": "ابعت",
+    "switchLabel": "Switch to English",
+    "you": "أنت"
+  },
+  "startChips": [
+    "currentRole",
+    "projects",
+    "cv",
+    "contact"
+  ],
+  "fallback": {
+    "answer": "مش عندي إجابة للسؤال ده، بس عمرو نفسه يرد عليك.",
+    "chips": [
+      "contact",
+      "cv"
+    ]
+  },
+  "refusal": {
+    "answer": "مش بشارك تفاصيل شخصية زي دي، بس عمرو نفسه يرد عليك.",
+    "chips": [
+      "contact",
+      "cv"
+    ],
+    "keywords": [
+      "سن",
+      "سنه",
+      "كام سنة",
+      "عمره",
+      "مولود",
+      "عيد ميلاد",
+      "عنوان",
+      "ساكن",
+      "بيت",
+      "رقم",
+      "موبايل",
+      "تليفون",
+      "واتساب",
+      "مرتب",
+      "راتب",
+      "بياخد",
+      "فلوس",
+      "متجوز",
+      "جواز",
+      "جوز",
+      "مراته",
+      "عزابي",
+      "اطفال",
+      "ولاد",
+      "بتدور على شغل",
+      "شغل جديد",
+      "متاح للعمل",
+      "بتوظف"
+    ]
+  },
+  "entries": [
+    {
+      "id": "currentRole",
+      "label": "بيشتغل إيه دلوقتي",
+      "questions": [
+        "بيشتغل على إيه دلوقتي؟"
+      ],
+      "keywords": [
+        "بيشتغل",
+        "شغل",
+        "دلوقتي",
+        "حاليا",
+        "وظيفة",
+        "منصب",
+        "بارك",
+        "park",
+        "park technology"
+      ],
+      "answer": "بيدير الـQA والأتمتة لمنتجين في Park Technology، ومؤسس Touch.",
+      "card": {
+        "eyebrow": "شغله دلوقتي",
+        "title": "Park Technology",
+        "meta": "Magic Stamp و Mawared · لندن، ريموت",
+        "action": "شوف الخبرة كلها",
+        "href": "/about"
+      },
+      "chips": [
+        "touch",
+        "cv"
+      ]
+    },
+    {
+      "id": "touch",
+      "label": "يعني إيه Touch؟",
+      "questions": [
+        "يعني إيه Touch؟"
+      ],
+      "keywords": [
+        "touch",
+        "تاتش",
+        "منتج",
+        "مؤسس",
+        "شركة",
+        "ستارتب"
+      ],
+      "answer": "Touch منتج من تأسيسه، وتفاصيله على صفحة المشاريع.",
+      "card": {
+        "eyebrow": "مشروع",
+        "title": "Touch",
+        "meta": "منتج من تأسيسه",
+        "action": "شوفه في المشاريع",
+        "href": "/projects"
+      },
+      "chips": [
+        "projects",
+        "contact"
+      ]
+    },
+    {
+      "id": "harness",
+      "label": "الهارنس",
+      "questions": [
+        "يعني إيه الهارنس؟"
+      ],
+      "keywords": [
+        "هارنس",
+        "harness",
+        "بايثون",
+        "python",
+        "أجنت",
+        "agent",
+        "أدوات"
+      ],
+      "answer": "أداة بايثون بيكتبها بنفسه لتشغيل تجارب الأجنت والأدوات أوتوماتيك.",
+      "card": {
+        "eyebrow": "مشروع",
+        "title": "harness",
+        "meta": "أداة Python لتشغيل الأجنت والأدوات",
+        "action": "شوفه في المشاريع",
+        "href": "/projects"
+      },
+      "chips": [
+        "stack",
+        "projects"
+      ]
+    },
+    {
+      "id": "stack",
+      "label": "بيشتغل بإيه",
+      "questions": [
+        "بيشتغل بإيه؟"
+      ],
+      "keywords": [
+        "stack",
+        "ستاك",
+        "أدوات",
+        "مهارات",
+        "playwright",
+        "appium",
+        "webdriverio",
+        "selenium",
+        "api",
+        "performance",
+        "اختبار"
+      ],
+      "answer": "Playwright و Appium و WebdriverIO، وكمان API والأداء والاختبار بالـAI.",
+      "card": {
+        "eyebrow": "الستاك",
+        "title": "Playwright · Appium · WebdriverIO",
+        "meta": "API والأداء واختبار بالـAI",
+        "action": "اقرأ المقالات",
+        "href": "/articles"
+      },
+      "chips": [
+        "experience",
+        "articles"
+      ]
+    },
+    {
+      "id": "experience",
+      "label": "الخبرة",
+      "questions": [
+        "عنده خبرة قد إيه؟"
+      ],
+      "keywords": [
+        "خبرة",
+        "سنين",
+        "سنة خبرة",
+        "قد إيه",
+        "سينيور",
+        "تاريخ",
+        "14"
+      ],
+      "answer": "14 سنة وأكتر في الـQA بين الـFinTech والـERP والتجارة والتسلية والصحة واللياقة.",
+      "card": {
+        "eyebrow": "الخبرة",
+        "title": "14+ سنة في الـQA",
+        "meta": "FinTech · ERP · تجارة · تسلية · صحة",
+        "action": "شوف صفحة عنّي",
+        "href": "/about"
+      },
+      "chips": [
+        "currentRole",
+        "cv"
+      ]
+    },
+    {
+      "id": "articles",
+      "label": "المقالات",
+      "questions": [
+        "بيكتب عن إيه؟"
+      ],
+      "keywords": [
+        "مقالات",
+        "بيكتب",
+        "كتابة",
+        "بلوج",
+        "مواضيع",
+        "اقرا"
+      ],
+      "answer": "بيكتب عن Playwright والأداء واختبار البرمجيات بالـAI.",
+      "card": {
+        "eyebrow": "كتابة",
+        "title": "المقالات",
+        "meta": "Playwright · الأداء · الـAI",
+        "action": "اقرأ المقالات",
+        "href": "/articles"
+      },
+      "chips": [
+        "stack",
+        "projects"
+      ]
+    },
+    {
+      "id": "projects",
+      "label": "المشاريع",
+      "questions": [
+        "عمل إيه؟"
+      ],
+      "keywords": [
+        "مشاريع",
+        "مشروع",
+        "عمل",
+        "بورتفوليو",
+        "أمثلة"
+      ],
+      "answer": "Touch والهارنس والموقع ده، وشوية أدوات إنتاج.",
+      "card": {
+        "eyebrow": "المشاريع",
+        "title": "حاجات عملها",
+        "meta": "Touch · harness · الموقع ده · أدوات إنتاج",
+        "action": "شوف كل المشاريع",
+        "href": "/projects"
+      },
+      "chips": [
+        "touch",
+        "harness"
+      ]
+    },
+    {
+      "id": "cv",
+      "label": "الـCV",
+      "questions": [
+        "أشوف الـCV؟"
+      ],
+      "keywords": [
+        "cv",
+        "سي في",
+        "سيرة",
+        "تحميل",
+        "نزل",
+        "pdf",
+        "وظيفة"
+      ],
+      "answer": "الـCV على بعد كليك.",
+      "card": {
+        "eyebrow": "الـCV",
+        "title": "عمرو موسى — CV",
+        "meta": "الخبرة والستاك والمشاريع في ملف واحد",
+        "action": "افتح الـCV",
+        "href": "@cvUrl"
+      },
+      "chips": [
+        "contact",
+        "experience"
+      ]
+    },
+    {
+      "id": "contact",
+      "label": "التواصل",
+      "questions": [
+        "أكلمه إزاي؟"
+      ],
+      "keywords": [
+        "تواصل",
+        "ايميل",
+        "إيميل",
+        "ميل",
+        "كلم",
+        "اتصل",
+        "رسالة",
+        "شغل"
+      ],
+      "answer": "صفحة التواصل فيها الإيميل والموبايل.",
+      "card": {
+        "eyebrow": "التواصل",
+        "title": "كلّم عمرو",
+        "meta": "الإيميل والموبايل على صفحة التواصل",
+        "action": "افتح صفحة التواصل",
+        "href": "/contact"
+      },
+      "chips": [
+        "cv",
+        "currentRole"
+      ]
+    }
+  ],
+  "cvUrl": "https://drive.google.com/file/d/1tYidBkG-r6pVhq93B59tzfQmNzZ2JqVI/view"
+}
