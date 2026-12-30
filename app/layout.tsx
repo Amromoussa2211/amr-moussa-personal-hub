@@ -6,6 +6,7 @@ import { ClickEffects } from "@/components/click-effects";
 import { Footer } from "@/components/footer";
 import { Header } from "@/components/header";
 import { ScrollReveal } from "@/components/scroll-reveal";
+import { SiteAssistant } from "@/components/site-assistant";
 
 import "./globals.css";
 
@@ -68,6 +69,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <BackToTop />
           <ClickEffects />
           <ScrollReveal />
+          <SiteAssistant />
         </div>
       </body>
     </html>
