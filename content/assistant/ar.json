@@ -14,23 +14,38 @@
   },
   "startChips": [
     "currentRole",
+    "experience",
     "projects",
-    "cv",
-    "contact"
+    "cv"
   ],
   "fallback": {
-    "answer": "مش عندي إجابة للسؤال ده، بس عمرو نفسه يرد عليك.",
+    "answer": "أنا بجاوب من الـCV والموقع بس، والسؤال ده مش موجود فيهم. جرّب تسألني عن شغله دلوقتي، الشركات اللي اشتغل فيها، الستاك، Kafka، TypeScript، النتايج، المشاريع أو الـCV. أو ابعتله السؤال وهو يرد عليك بنفسه.",
     "chips": [
-      "contact",
+      "currentRole",
+      "employers",
       "cv"
-    ]
+    ],
+    "card": {
+      "eyebrow": "ابعتهاله",
+      "title": "إيميل لعمرو",
+      "meta": "سؤالك يوصله على طول",
+      "action": "اكتبله",
+      "href": "mailto:amro_kaza@hotmail.com?subject=Question%20from%20your%20site"
+    }
   },
   "refusal": {
-    "answer": "مش بشارك تفاصيل شخصية زي دي، بس عمرو نفسه يرد عليك.",
+    "answer": "دي حاجة شخصية مش عن الشغل، فأسيبها له هو. إنما عن خبرته أو الستاك أو النتايج أو المشاريع أقدر أجاوبك هنا.",
     "chips": [
       "contact",
       "cv"
     ],
+    "card": {
+      "eyebrow": "اسأله هو",
+      "title": "إيميل لعمرو",
+      "meta": "هو اللي بيرد على دي",
+      "action": "اكتبله",
+      "href": "mailto:amro_kaza@hotmail.com?subject=Question%20from%20your%20site"
+    },
     "keywords": [
       "سن",
       "سنه",
@@ -40,26 +55,19 @@
       "عيد ميلاد",
       "عنوان",
       "ساكن",
-      "بيت",
-      "رقم",
-      "موبايل",
-      "تليفون",
-      "واتساب",
-      "مرتب",
-      "راتب",
-      "بياخد",
-      "فلوس",
+      "بيته",
       "متجوز",
       "جواز",
-      "جوز",
       "مراته",
       "عزابي",
       "اطفال",
       "ولاد",
-      "بتدور على شغل",
-      "شغل جديد",
-      "متاح للعمل",
-      "بتوظف"
+      "مرتب",
+      "راتب",
+      "بياخد كام",
+      "دين",
+      "سياسة",
+      "بيقبض"
     ]
   },
   "entries": [
@@ -71,26 +79,117 @@
       ],
       "keywords": [
         "بيشتغل",
-        "شغل",
         "دلوقتي",
         "حاليا",
         "وظيفة",
         "منصب",
         "بارك",
         "park",
-        "park technology"
+        "park technology",
+        "magic stamp",
+        "mawared"
       ],
-      "answer": "بيدير الـQA والأتمتة لمنتجين في Park Technology، ومؤسس Touch.",
+      "answer": "عمرو شغال QA وأتمتة في Park Technology، ريموت مع فريق لندن، من نوفمبر ٢٠٢٦. مسؤول عن الجودة لمنتجين: Magic Stamp، منصة ولاء ومكافآت فيها كروت طوابع وMagic Codes وكوبونات وبوابة للتجار وداشبورد للعمليات، وMawared، منصة سعودية لتوظيف العمالة المنزلية فيها مدفوعات واسترداد.",
       "card": {
         "eyebrow": "شغله دلوقتي",
         "title": "Park Technology",
-        "meta": "Magic Stamp و Mawared · لندن، ريموت",
+        "meta": "QA وأتمتة · من نوفمبر ٢٠٢٦ · لندن، ريموت",
         "action": "شوف الخبرة كلها",
         "href": "/about"
       },
       "chips": [
-        "touch",
-        "cv"
+        "employers",
+        "touch"
+      ]
+    },
+    {
+      "id": "employers",
+      "label": "اشتغل فين",
+      "questions": [
+        "اشتغل في أي شركات؟"
+      ],
+      "keywords": [
+        "شركات",
+        "شركة",
+        "اشتغل فين",
+        "تاريخه",
+        "قبل كده",
+        "vast",
+        "vast group",
+        "willma",
+        "nadsoft",
+        "back and front",
+        "back&front"
+      ],
+      "answer": "Park Technology، QA وأتمتة، من نوفمبر ٢٠٢٦ لحد دلوقتي، ريموت مع لندن. قبلها Vast Group، Senior QA، من يناير لنوفمبر ٢٠٢٦، مدفوعات FinTech في السعودية. Willma.life، Senior QC، من ديسمبر ٢٠٢٤ لديسمبر ٢٠٢٥، صحة ولياقة. Nadsoft، Senior QA Automation، من يناير ٢٠٢٣ لأغسطس ٢٠٢٤، ترفيه في الأردن ريموت. وBack&Front، QC، من ٢٠١٢ لـ٢٠٢٣، ERP وتجزئة في مصر.",
+      "card": {
+        "eyebrow": "الشركات",
+        "title": "خمس وظايف من ٢٠١٢",
+        "meta": "Park Technology · Vast Group · Willma.life · Nadsoft · Back&Front",
+        "action": "شوف التايم لاين",
+        "href": "/about"
+      },
+      "chips": [
+        "currentRole",
+        "experience"
+      ]
+    },
+    {
+      "id": "experience",
+      "label": "الخبرة",
+      "questions": [
+        "عنده خبرة قد إيه؟"
+      ],
+      "keywords": [
+        "خبرة",
+        "سنين",
+        "سنة خبرة",
+        "قد إيه",
+        "سينيور",
+        "14"
+      ],
+      "answer": "١٤ سنة وأكتر في الـQA، وسينيور أو ليد في معظمهم. بدأ في ERP والتجزئة، وعدّى على الترفيه والصحة واللياقة ومدفوعات الـFinTech، ودلوقتي بيدير الجودة والأتمتة لمنتجين في Park Technology.",
+      "card": {
+        "eyebrow": "الخبرة",
+        "title": "١٤+ سنة في الـQA",
+        "meta": "ERP · تجزئة · ترفيه · صحة · FinTech · ولاء",
+        "action": "شوف صفحة عنّي",
+        "href": "/about"
+      },
+      "chips": [
+        "employers",
+        "wins"
+      ]
+    },
+    {
+      "id": "industries",
+      "label": "المجالات",
+      "questions": [
+        "اشتغل في إيه مجالات؟"
+      ],
+      "keywords": [
+        "مجالات",
+        "مجال",
+        "قطاعات",
+        "فينتك",
+        "fintech",
+        "صحة",
+        "ترفيه",
+        "تجزئة",
+        "erp",
+        "ولاء"
+      ],
+      "answer": "مدفوعات FinTech، صحة ولياقة، ترفيه، ERP وتجزئة، ولاء ومكافآت، ومنصة توظيف سعودية. كل مجال فيهم بيكسر بشكل مختلف: دقة الفلوس، بيانات الصحة، تشغيل الفيديو، والأسعار والمخزون.",
+      "card": {
+        "eyebrow": "المجالات",
+        "title": "ست مجالات",
+        "meta": "FinTech · صحة · ترفيه · ERP وتجزئة · ولاء · توظيف",
+        "action": "شوف صفحة عنّي",
+        "href": "/about"
+      },
+      "chips": [
+        "employers",
+        "currentRole"
       ]
     },
     {
@@ -104,20 +203,20 @@
         "تاتش",
         "منتج",
         "مؤسس",
-        "شركة",
-        "ستارتب"
+        "ستارتب",
+        "ماركت"
       ],
-      "answer": "Touch منتج من تأسيسه، وتفاصيله على صفحة المشاريع.",
+      "answer": "Touch ماركت بليس هو شارك في تأسيسه في ديسمبر ٢٠٢٦: حجز صالونات وسبا وستايليست بيجي البيت، لمصر والسعودية والإمارات وقبرص، مبني كـPWA على Next.js وPrisma وPostgres. وهو مسؤول عن اتجاه المنتج وجودة الفلو كله، من الحجز والتسجيل لحد المدفوعات وطبقة الولاء.",
       "card": {
         "eyebrow": "مشروع",
         "title": "Touch",
-        "meta": "منتج من تأسيسه",
-        "action": "شوفه في المشاريع",
-        "href": "/projects"
+        "meta": "شريك مؤسس · Next.js وPrisma وPostgres · مصر والسعودية والإمارات وقبرص",
+        "action": "شوف صفحة المشروع",
+        "href": "/projects/touch"
       },
       "chips": [
         "projects",
-        "contact"
+        "currentRole"
       ]
     },
     {
@@ -133,18 +232,18 @@
         "python",
         "أجنت",
         "agent",
-        "أدوات"
+        "أوركسترا"
       ],
-      "answer": "أداة بايثون بيكتبها بنفسه لتشغيل تجارب الأجنت والأدوات أوتوماتيك.",
+      "answer": "الـQA Agent Harness أداة كتبها بنفسه بالبايثون لاختبار البرمجيات بالـAI: ووركفلو من ١٤ مرحلة من الاستلام لحد التقرير، وشغال على أي منتج مش مربوط بواحد. هو بيستخدمه في توليد وتحليل الاختبارات بالأجنت.",
       "card": {
         "eyebrow": "مشروع",
-        "title": "harness",
-        "meta": "أداة Python لتشغيل الأجنت والأدوات",
+        "title": "QA Agent Harness",
+        "meta": "بايثون · ١٤ مرحلة · اختبار بالأجنت",
         "action": "شوفه في المشاريع",
         "href": "/projects"
       },
       "chips": [
-        "stack",
+        "aiInQa",
         "projects"
       ]
     },
@@ -163,49 +262,369 @@
         "appium",
         "webdriverio",
         "selenium",
-        "api",
-        "performance",
+        "cypress",
+        "robot framework",
         "اختبار"
       ],
-      "answer": "Playwright و Appium و WebdriverIO، وكمان API والأداء والاختبار بالـAI.",
+      "answer": "Playwright هي أداة الأتمتة الأساسية عنده للويب، ومعاها Cypress وSelenium وRobot Framework، وللموبايل Appium وWebDriverIO. كل حاجة مبنية على Page Objects وfixtures وتشغيل متوازي، عشان السويتات تعيش مع التغييرات مش تتعاد من الأول.",
       "card": {
         "eyebrow": "الستاك",
-        "title": "Playwright · Appium · WebdriverIO",
-        "meta": "API والأداء واختبار بالـAI",
+        "title": "Playwright · Cypress · Appium · WebDriverIO",
+        "meta": "POM · fixtures · تشغيل متوازي",
         "action": "اقرأ المقالات",
         "href": "/articles"
       },
       "chips": [
-        "experience",
-        "articles"
+        "apiData",
+        "code"
       ]
     },
     {
-      "id": "experience",
-      "label": "الخبرة",
+      "id": "apiData",
+      "label": "الـAPI والداتا",
       "questions": [
-        "عنده خبرة قد إيه؟"
+        "بيختبر الـAPI إزاي؟"
       ],
       "keywords": [
-        "خبرة",
-        "سنين",
-        "سنة خبرة",
-        "قد إيه",
-        "سينيور",
-        "تاريخ",
-        "14"
+        "api",
+        "apis",
+        "graphql",
+        "rest",
+        "postman",
+        "newman",
+        "swagger",
+        "microservices",
+        "داتا",
+        "sql",
+        "postgres",
+        "mongo",
+        "kibana",
+        "cloudwatch"
       ],
-      "answer": "14 سنة وأكتر في الـQA بين الـFinTech والـERP والتجارة والتسلية والصحة واللياقة.",
+      "answer": "اختبار الـAPI والتكامل بـREST وGraphQL مع Postman وNewman وSwagger وREST Assured. وعلى مستوى الداتا بيشتغل على SQL Server وPostgreSQL وMongoDB، وبيتحقق من الأنظمة اللي شغالة بالرسايل على Kafka، وبيقرأ السلوك من Kibana وCloudWatch.",
       "card": {
-        "eyebrow": "الخبرة",
-        "title": "14+ سنة في الـQA",
-        "meta": "FinTech · ERP · تجارة · تسلية · صحة",
+        "eyebrow": "API وداتا",
+        "title": "REST · GraphQL · Kafka",
+        "meta": "Postman · Newman · SQL Server · PostgreSQL · MongoDB",
         "action": "شوف صفحة عنّي",
         "href": "/about"
       },
       "chips": [
-        "currentRole",
+        "kafka",
+        "stack"
+      ]
+    },
+    {
+      "id": "kafka",
+      "label": "Kafka",
+      "questions": [
+        "اشتغل على Kafka؟"
+      ],
+      "keywords": [
+        "kafka",
+        "كافكا",
+        "رسايل",
+        "message",
+        "event driven",
+        "distributed"
+      ],
+      "answer": "أيوه. في Vast Group كان بيتحقق من أنظمة مدفوعات موزعة وشغالة بالرسايل على Kafka، وكان بيتابع السلوك من Kibana وCloudWatch. والشغل ده كان فيه كمان microservices وREST APIs بـPostman وSwagger وNewman.",
+      "card": {
+        "eyebrow": "Kafka",
+        "title": "مدفوعات بالرسايل",
+        "meta": "Kafka · Kibana · CloudWatch · microservices",
+        "action": "شوف صفحة عنّي",
+        "href": "/about"
+      },
+      "chips": [
+        "apiData",
+        "employers"
+      ]
+    },
+    {
+      "id": "code",
+      "label": "بيكتب إيه",
+      "questions": [
+        "بيعرف TypeScript؟"
+      ],
+      "keywords": [
+        "typescript",
+        "javascript",
+        "python",
+        "c#",
+        "node",
+        "كود",
+        "برمجة",
+        "مطور"
+      ],
+      "answer": "أيوه. JavaScript وTypeScript هما لغته اليومية: الموقع ده وTouch الاتنين Next.js وTypeScript، وسويتات Playwright بتاعته TypeScript كمان. وكمان بيكتب C# من أيام الـERP، وSQL، وبايثون لأدواته.",
+      "card": {
+        "eyebrow": "اللغات",
+        "title": "TypeScript · JavaScript · C# · Python",
+        "meta": "Next.js · Playwright · Node.js · SQL",
+        "action": "شوف المشاريع",
+        "href": "/projects"
+      },
+      "chips": [
+        "stack",
+        "harness"
+      ]
+    },
+    {
+      "id": "performance",
+      "label": "الأداء والأمان",
+      "questions": [
+        "بيعمل Performance Testing؟"
+      ],
+      "keywords": [
+        "performance",
+        "أداء",
+        "load",
+        "jmeter",
+        "latency",
+        "security",
+        "أمان",
+        "owasp",
+        "اختراق"
+      ],
+      "answer": "JMeter لبروفايلات التحميل، وبيقرأ الـtail latency مش المتوسطات، لأن المتوسط بيخبي الطلبات اللي الناس بتشتكي منها. وكمان بيعمل Security Scanning بـOWASP وأداة Farida، وعمل ده على منتجات FinTech وصحة.",
+      "card": {
+        "eyebrow": "أداء وأمان",
+        "title": "JMeter · OWASP · Farida",
+        "meta": "بروفايلات تحميل · tail latency · فحص أمان",
+        "action": "اقرأ المقالات",
+        "href": "/articles"
+      },
+      "chips": [
+        "stack",
+        "wins"
+      ]
+    },
+    {
+      "id": "ciCd",
+      "label": "CI/CD",
+      "questions": [
+        "بيستخدم إيه في الـCI؟"
+      ],
+      "keywords": [
+        "ci",
+        "cd",
+        "ci/cd",
+        "pipeline",
+        "github actions",
+        "gitlab",
+        "jenkins",
+        "docker",
+        "devops",
+        "quality gate"
+      ],
+      "answer": "GitHub Actions وGitLab CI وJenkins، ومعاهم Docker. بيركّب Quality Gates في الـpipeline عشان السويت اللي بيفشل يوقف الريليز، ومن هنا جت الـ٦٠٪ أسرع في النشر والـ٩٠٪ أقل في الريلز الفاشلة.",
+      "card": {
+        "eyebrow": "CI/CD",
+        "title": "GitHub Actions · GitLab CI · Jenkins",
+        "meta": "Docker · Quality Gates · تحقق قبل الريليز",
+        "action": "شوف صفحة عنّي",
+        "href": "/about"
+      },
+      "chips": [
+        "wins",
+        "stack"
+      ]
+    },
+    {
+      "id": "aiInQa",
+      "label": "الـAI في الاختبار",
+      "questions": [
+        "بيستخدم الـAI في الاختبار إزاي؟"
+      ],
+      "keywords": [
+        "ai",
+        "ذكاء اصطناعي",
+        "llm",
+        "prompt",
+        "أجنت",
+        "agentic"
+      ],
+      "answer": "اختبار البرمجيات بالـAI هو أكتر حاجة بيصرف عليها وقته دلوقتي: توليد اختبارات، تحليل، اختبار APIs، وووركفلو بالأجنت، بشرط إن الحكم الهندسي يفضل بإيد الإنسان. والـQA Agent Harness هو الأداة اللي بناها لده، وهو نفس الموضوع اللي كتاباته على الموقع بترجعله.",
+      "card": {
+        "eyebrow": "AI في الـQA",
+        "title": "ووركفلو اختبار بالأجنت",
+        "meta": "توليد · تحليل · أوركسترا",
+        "action": "اقرأ المقالات",
+        "href": "/articles"
+      },
+      "chips": [
+        "harness",
+        "articles"
+      ]
+    },
+    {
+      "id": "wins",
+      "label": "النتايج",
+      "questions": [
+        "عمل إيه بالظبط؟",
+        "إيه أقوى حاجة عملها؟"
+      ],
+      "keywords": [
+        "نتايج",
+        "إنجاز",
+        "انجازات",
+        "أرقام",
+        "مقاييس",
+        "أقوى",
+        "حقق",
+        "نوظفه",
+        "أوظفه",
+        "شاطر"
+      ],
+      "answer": "ست أرقام من الـCV: ٧٠٪ وقت أقل في الريجريشن بالأتمتة، ٩٥٪ تغطية أتمتة للرحلات الحرجة على الويب والموبايل، ٨٠٪ أقل في أعطال الإنتاج الحرجة، ٩٠٪ أقل في الريلز الفاشلة، ٦٠٪ أسرع في النشر بعد ربط الـQuality Gates بالـCI/CD، و٥+ مهندسين QA صغيرين اتدربوا على الأتمتة على إيده.",
+      "card": {
+        "eyebrow": "النتايج",
+        "title": "٧٠٪ ريجريشن أسرع و٨٠٪ أعطال حرجة أقل",
+        "meta": "٩٥٪ تغطية · ٩٠٪ ريلز فاشلة أقل · ٦٠٪ نشر أسرع",
+        "action": "شوف صفحة عنّي",
+        "href": "/about"
+      },
+      "chips": [
+        "experience",
+        "ciCd"
+      ]
+    },
+    {
+      "id": "mentorship",
+      "label": "التدريب والقيادة",
+      "questions": [
+        "بيقود أو بيدرب حد؟"
+      ],
+      "keywords": [
+        "يدرب",
+        "تدريب",
+        "mentor",
+        "قيادة",
+        "lead",
+        "مدير",
+        "فريق",
+        "junior"
+      ],
+      "answer": "درّب ٥+ مهندسين QA صغيرين على الأتمتة، وفي Back&Front كان قايد الاختبار اليدوي والآلي لوحدات ERP في التجزئة. وفي Vast Group كان شغال مع الديفيلوبرز وأصحاب المنتج على مقاييس الجودة ومعايير القبول واستراتيجية الاختبار.",
+      "card": {
+        "eyebrow": "قيادة وتدريب",
+        "title": "٥+ مهندسين اتدربوا",
+        "meta": "نقل للأتمتة · استراتيجية اختبار · معايير قبول",
+        "action": "شوف صفحة عنّي",
+        "href": "/about"
+      },
+      "chips": [
+        "wins",
+        "employers"
+      ]
+    },
+    {
+      "id": "certifications",
+      "label": "الشهادات",
+      "questions": [
+        "عنده إيه شهادات؟"
+      ],
+      "keywords": [
+        "شهادة",
+        "شهادات",
+        "معتمد",
+        "istqb",
+        "cste",
+        "secc",
+        "titda"
+      ],
+      "answer": "ISTQB Certified Tester Foundation Level، وCSTE (Certified Software Tester Engineer)، وشهادة اختبار يدوي وأتمتة من SECC/TITDA.",
+      "card": {
+        "eyebrow": "الشهادات",
+        "title": "ISTQB CTFL · CSTE",
+        "meta": "وكمان SECC/TITDA اختبار يدوي وأتمتة",
+        "action": "افتح الـCV",
+        "href": "@cvUrl"
+      },
+      "chips": [
+        "education",
         "cv"
+      ]
+    },
+    {
+      "id": "education",
+      "label": "التعليم",
+      "questions": [
+        "اتعلم فين؟"
+      ],
+      "keywords": [
+        "تعليم",
+        "دراسة",
+        "جامعة",
+        "كلية",
+        "بكالوريوس",
+        "اتخرج"
+      ],
+      "answer": "بكالوريوس من كلية التجارة في مصر، ٢٠٠٣ لـ٢٠٠٧. وكل اللي بعد كده كان شغل على الأرض وشهادات.",
+      "card": {
+        "eyebrow": "التعليم",
+        "title": "كلية التجارة، مصر",
+        "meta": "بكالوريوس · ٢٠٠٣ لـ٢٠٠٧",
+        "action": "افتح الـCV",
+        "href": "@cvUrl"
+      },
+      "chips": [
+        "certifications",
+        "cv"
+      ]
+    },
+    {
+      "id": "spoken",
+      "label": "اللغات",
+      "questions": [
+        "بيتكلم إنجليزي؟"
+      ],
+      "keywords": [
+        "انجليزي",
+        "إنجليزي",
+        "english",
+        "عربي",
+        "لغة",
+        "fluent"
+      ],
+      "answer": "العربي لغته الأم والإنجليزي fluent. بيشتغل ويكتب ويعمل انترفيوهات بالإنجليزي كل يوم، مع فريق في لندن وعملاء في الخليج.",
+      "card": {
+        "eyebrow": "اللغات",
+        "title": "عربي · إنجليزي fluent",
+        "meta": "لغة الشغل اليومية مع فريق في لندن",
+        "action": "شوف صفحة عنّي",
+        "href": "/about"
+      },
+      "chips": [
+        "experience",
+        "contact"
+      ]
+    },
+    {
+      "id": "projects",
+      "label": "المشاريع",
+      "questions": [
+        "عمل إيه؟"
+      ],
+      "keywords": [
+        "مشاريع",
+        "مشروع",
+        "بورتفوليو",
+        "أمثلة",
+        "بني"
+      ],
+      "answer": "Touch الماركت بليس اللي شارك في تأسيسه، والـQA Agent Harness، والموقع ده، وسويت أتمتة لبوابة مدفوعات FinTech، وفرايموورك موبايل لـWillma، وPOC لـPlaywright، ومولّد اختبارات AI Studio.",
+      "card": {
+        "eyebrow": "المشاريع",
+        "title": "حاجات بناها",
+        "meta": "Touch · QA Agent Harness · أتمتة مدفوعات · فرايموورك موبايل",
+        "action": "شوف كل المشاريع",
+        "href": "/projects"
+      },
+      "chips": [
+        "touch",
+        "harness"
       ]
     },
     {
@@ -219,46 +638,19 @@
         "بيكتب",
         "كتابة",
         "بلوج",
-        "مواضيع",
-        "اقرا"
+        "مواضيع"
       ],
-      "answer": "بيكتب عن Playwright والأداء واختبار البرمجيات بالـAI.",
+      "answer": "كتابة عملية عن Playwright والأداء واختبار البرمجيات بالـAI، من مشاريع حقيقية مش من الكتب. وكمان فيه Today I Learned بملاحظات قصيرة ومحددة.",
       "card": {
         "eyebrow": "كتابة",
         "title": "المقالات",
-        "meta": "Playwright · الأداء · الـAI",
+        "meta": "Playwright · أداء · AI · TIL",
         "action": "اقرأ المقالات",
         "href": "/articles"
       },
       "chips": [
         "stack",
-        "projects"
-      ]
-    },
-    {
-      "id": "projects",
-      "label": "المشاريع",
-      "questions": [
-        "عمل إيه؟"
-      ],
-      "keywords": [
-        "مشاريع",
-        "مشروع",
-        "عمل",
-        "بورتفوليو",
-        "أمثلة"
-      ],
-      "answer": "Touch والهارنس والموقع ده، وشوية أدوات إنتاج.",
-      "card": {
-        "eyebrow": "المشاريع",
-        "title": "حاجات عملها",
-        "meta": "Touch · harness · الموقع ده · أدوات إنتاج",
-        "action": "شوف كل المشاريع",
-        "href": "/projects"
-      },
-      "chips": [
-        "touch",
-        "harness"
+        "aiInQa"
       ]
     },
     {
@@ -272,21 +664,20 @@
         "سي في",
         "سيرة",
         "تحميل",
-        "نزل",
         "pdf",
-        "وظيفة"
+        "recruiter"
       ],
-      "answer": "الـCV على بعد كليك.",
+      "answer": "الـCV على بعد كليك: الخبرة والستاك والمشاريع في ملف واحد، متحدث ديسمبر ٢٠٢٦.",
       "card": {
         "eyebrow": "الـCV",
-        "title": "عمرو موسى — CV",
-        "meta": "الخبرة والستاك والمشاريع في ملف واحد",
+        "title": "عمرو موسى — CV (ديسمبر ٢٠٢٦)",
+        "meta": "PDF · خبرة وستاك ومشاريع",
         "action": "افتح الـCV",
         "href": "@cvUrl"
       },
       "chips": [
         "contact",
-        "experience"
+        "employers"
       ]
     },
     {
@@ -299,17 +690,17 @@
         "تواصل",
         "ايميل",
         "إيميل",
-        "ميل",
         "كلم",
         "اتصل",
         "رسالة",
-        "شغل"
+        "linkedin",
+        "github"
       ],
-      "answer": "صفحة التواصل فيها الإيميل والموبايل.",
+      "answer": "إيميله amro_kaza@hotmail.com. وصفحة التواصل فيها كمان الموبايل وLinkedIn وGitHub وX.",
       "card": {
         "eyebrow": "التواصل",
         "title": "كلّم عمرو",
-        "meta": "الإيميل والموبايل على صفحة التواصل",
+        "meta": "إيميل وموبايل وLinkedIn وGitHub",
         "action": "افتح صفحة التواصل",
         "href": "/contact"
       },
@@ -317,6 +708,96 @@
         "cv",
         "currentRole"
       ]
+    }
+  ],
+  "pending": [
+    {
+      "id": "location",
+      "label": "ساكن فين",
+      "questions": [
+        "هو ساكن فين؟",
+        "هو في مصر؟"
+      ],
+      "keywords": [
+        "ساكن فين",
+        "مقيم فين",
+        "القاهرة",
+        "cairo",
+        "timezone",
+        "ريموت من فين"
+      ],
+      "todo": "TODO(amr): confirm where he is based and which hours he keeps. The CV says Cairo, Egypt and the site says London, remote. Write: city, timezone, and the overlap he offers."
+    },
+    {
+      "id": "noticePeriod",
+      "label": "مدة الإخطار",
+      "questions": [
+        "مدة الإخطار قد إيه؟",
+        "يقدر يبدأ امتى؟"
+      ],
+      "keywords": [
+        "notice",
+        "اخطار",
+        "إخطار",
+        "يبدأ امتى",
+        "معاد البدء"
+      ],
+      "todo": "TODO(amr): confirm his notice period and earliest start date."
+    },
+    {
+      "id": "contract",
+      "label": "كونتراكت ولا فول تايم",
+      "questions": [
+        "متاح لشغل كونتراكت؟",
+        "متاح من فبراير؟"
+      ],
+      "keywords": [
+        "متاح",
+        "متاح للعمل",
+        "كونتراكت",
+        "contract",
+        "فريلانس",
+        "part time",
+        "full time",
+        "بيدور على شغل",
+        "شغل جديد",
+        "بتوظف"
+      ],
+      "todo": "TODO(amr): confirm whether he is open to contract, part-time or full-time only, and whether the widget may say he is looking."
+    },
+    {
+      "id": "teamSize",
+      "label": "حجم الفريق",
+      "questions": [
+        "بيدير فريق؟",
+        "الفريق كام واحد؟"
+      ],
+      "keywords": [
+        "حجم الفريق",
+        "كام واحد",
+        "مدير فريق",
+        "بيتابع مين"
+      ],
+      "todo": "TODO(amr): confirm whether he leads people at Park Technology and how many."
+    },
+    {
+      "id": "rates",
+      "label": "الأسعار",
+      "questions": [
+        "الأسعار إيه؟",
+        "متوقع كام؟"
+      ],
+      "keywords": [
+        "سعر",
+        "أسعار",
+        "اسعار",
+        "rate",
+        "day rate",
+        "راتب متوقع",
+        "package",
+        "compensation"
+      ],
+      "todo": "TODO(amr): confirm the rate policy: publish a range, publish a day rate, or route every money question to the call."
     }
   ],
   "cvUrl": "https://drive.google.com/file/d/1tYidBkG-r6pVhq93B59tzfQmNzZ2JqVI/view"
