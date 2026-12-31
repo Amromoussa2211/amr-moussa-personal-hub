@@ -14,23 +14,38 @@
   },
   "startChips": [
     "currentRole",
+    "experience",
     "projects",
-    "cv",
-    "contact"
+    "cv"
   ],
   "fallback": {
-    "answer": "I don't have an answer for that one, but Amr will answer you himself.",
+    "answer": "I only answer from his CV and this site, and that one is not in there. Try me on his current role, the companies he has worked at, the stack, Kafka, TypeScript, results, projects or the CV. Or send him the question and he will answer it himself.",
     "chips": [
-      "contact",
+      "currentRole",
+      "employers",
       "cv"
-    ]
+    ],
+    "card": {
+      "eyebrow": "Pass it on",
+      "title": "Email Amr",
+      "meta": "Your question goes straight to him",
+      "action": "Write to him",
+      "href": "mailto:amro_kaza@hotmail.com?subject=Question%20from%20your%20site"
+    }
   },
   "refusal": {
-    "answer": "I don't share personal details like that, but Amr will answer you himself.",
+    "answer": "That is his personal life rather than his work, so I will leave it to him. For his experience, stack, results or projects I can answer right here.",
     "chips": [
       "contact",
       "cv"
     ],
+    "card": {
+      "eyebrow": "Ask him directly",
+      "title": "Email Amr",
+      "meta": "He answers these himself",
+      "action": "Write to him",
+      "href": "mailto:amro_kaza@hotmail.com?subject=Question%20from%20your%20site"
+    },
     "keywords": [
       "age",
       "old",
@@ -42,17 +57,6 @@
       "where does he live",
       "where he lives",
       "home address",
-      "phone",
-      "phone number",
-      "mobile",
-      "whatsapp",
-      "number",
-      "salary",
-      "pay",
-      "how much does he earn",
-      "earn",
-      "day rate",
-      "money",
       "married",
       "marriage",
       "wife",
@@ -60,11 +64,13 @@
       "marital",
       "kids",
       "children",
-      "job hunting",
-      "looking for a job",
-      "open to work",
-      "available for work",
-      "hiring"
+      "salary",
+      "how much does he earn",
+      "earn",
+      "day rate",
+      "money",
+      "religion",
+      "politics"
     ]
   },
   "entries": [
@@ -72,7 +78,7 @@
       "id": "currentRole",
       "label": "What he does now",
       "questions": [
-        "What's he working on right now?",
+        "What is he working on right now?",
         "What does he do?",
         "What is his current role?"
       ],
@@ -82,27 +88,125 @@
         "current job",
         "working on",
         "right now",
-        "now",
         "role",
-        "job",
-        "work",
         "works",
         "position",
         "park",
         "park technology",
-        "day to day"
+        "day to day",
+        "magic stamp",
+        "mawared"
       ],
-      "answer": "He runs QA and automation for two products at Park Technology, and co-founded Touch.",
+      "answer": "He is QA and automation engineer at Park Technology, remote with the London team since November 2026. He owns quality for two products: Magic Stamp, a loyalty and rewards platform with stamp cards, Magic Codes, vouchers, a vendor portal and an operations dashboard, and Mawared, a Saudi domestic-worker hiring platform with payments and refunds.",
       "card": {
         "eyebrow": "Current role",
         "title": "Park Technology",
-        "meta": "Magic Stamp and Mawared · London, remote",
+        "meta": "QA & Automation Engineer · Nov 2026 to today · London, remote",
         "action": "See full experience",
         "href": "/about"
       },
       "chips": [
-        "touch",
-        "cv"
+        "employers",
+        "touch"
+      ]
+    },
+    {
+      "id": "employers",
+      "label": "Where he has worked",
+      "questions": [
+        "Which companies has he worked for?",
+        "What is his work history?"
+      ],
+      "keywords": [
+        "companies",
+        "company",
+        "employers",
+        "worked at",
+        "work history",
+        "career history",
+        "previous",
+        "last job",
+        "past roles",
+        "vast",
+        "vast group",
+        "willma",
+        "nadsoft",
+        "back and front",
+        "back&front"
+      ],
+      "answer": "Park Technology, QA and Automation Engineer, November 2026 to today, remote with London. Before that Vast Group, Senior QA Engineer, January to November 2026, FinTech payments in Saudi Arabia. Willma.life, Senior QC Tester, December 2024 to December 2025, health and fitness. Nadsoft, Senior QA Automation Engineer, January 2023 to August 2024, entertainment in Jordan, remote. And Back&Front, QC Engineer, 2012 to 2023, ERP and retail in Egypt.",
+      "card": {
+        "eyebrow": "Employers",
+        "title": "Five roles since 2012",
+        "meta": "Park Technology · Vast Group · Willma.life · Nadsoft · Back&Front",
+        "action": "See the timeline",
+        "href": "/about"
+      },
+      "chips": [
+        "currentRole",
+        "experience"
+      ]
+    },
+    {
+      "id": "experience",
+      "label": "Experience",
+      "questions": [
+        "How much experience does he have?"
+      ],
+      "keywords": [
+        "experience",
+        "years",
+        "senior",
+        "seniority",
+        "background",
+        "history",
+        "how long",
+        "14"
+      ],
+      "answer": "14+ years in QA, senior or lead for most of it. He started on ERP and retail, then moved through entertainment, health and fitness and FinTech payments, and now runs QA and automation for two products at Park Technology.",
+      "card": {
+        "eyebrow": "Experience",
+        "title": "14+ years in QA",
+        "meta": "ERP · retail · entertainment · health · FinTech · loyalty",
+        "action": "More on About",
+        "href": "/about"
+      },
+      "chips": [
+        "employers",
+        "wins"
+      ]
+    },
+    {
+      "id": "industries",
+      "label": "Industries",
+      "questions": [
+        "What industries has he worked in?"
+      ],
+      "keywords": [
+        "industries",
+        "industry",
+        "domains",
+        "domain",
+        "fintech",
+        "healthcare",
+        "health",
+        "entertainment",
+        "retail",
+        "erp",
+        "loyalty",
+        "sectors"
+      ],
+      "answer": "FinTech payments, health and fitness, entertainment, ERP and retail, loyalty and rewards, and a Saudi HR marketplace. Each one has a different failure mode: money accuracy, health data, media playback, stock and pricing.",
+      "card": {
+        "eyebrow": "Industries",
+        "title": "Six domains",
+        "meta": "FinTech · health · entertainment · ERP/retail · loyalty · HR marketplace",
+        "action": "More on About",
+        "href": "/about"
+      },
+      "chips": [
+        "employers",
+        "currentRole"
       ]
     },
     {
@@ -119,45 +223,48 @@
         "startup",
         "co-founder",
         "cofounder",
-        "founder"
+        "founder",
+        "marketplace"
       ],
-      "answer": "Touch is a product he co-founded. The projects page has the write-up.",
+      "answer": "Touch is a marketplace he co-founded in December 2026: salon, spa and home-visit styling bookings for Egypt, Saudi Arabia, the UAE and Cyprus, built as a web PWA on Next.js, Prisma and Postgres. He owns the product direction and the quality of the whole flow, from booking and onboarding to payments and the loyalty layer.",
       "card": {
         "eyebrow": "Project",
         "title": "Touch",
-        "meta": "Co-founded product",
-        "action": "See it on Projects",
-        "href": "/projects"
+        "meta": "Co-founder · Next.js, Prisma, Postgres · Egypt, Saudi, UAE, Cyprus",
+        "action": "See the project page",
+        "href": "/projects/touch"
       },
       "chips": [
         "projects",
-        "contact"
+        "currentRole"
       ]
     },
     {
       "id": "harness",
-      "label": "The harness",
+      "label": "The QA Agent Harness",
       "questions": [
         "What is the harness?"
       ],
       "keywords": [
         "harness",
         "agent",
+        "agentic",
         "tool runs",
         "python",
         "automation framework",
-        "his tooling"
+        "his tooling",
+        "orchestration"
       ],
-      "answer": "It is his Python tooling for driving automated agent and tool runs.",
+      "answer": "The QA Agent Harness is his own Python framework for AI-assisted QA: a 14-stage workflow that runs from intake to reporting and is project-agnostic, so the same orchestration works against any product. It is what he uses for agentic test generation and analysis.",
       "card": {
         "eyebrow": "Project",
-        "title": "harness",
-        "meta": "Python harness for automated agent and tool runs",
+        "title": "QA Agent Harness",
+        "meta": "Python · 14-stage workflow · agentic QA",
         "action": "See it on Projects",
         "href": "/projects"
       },
       "chips": [
-        "stack",
+        "aiInQa",
         "projects"
       ]
     },
@@ -165,7 +272,7 @@
       "id": "stack",
       "label": "His stack",
       "questions": [
-        "What's his stack?"
+        "What is his stack?"
       ],
       "keywords": [
         "stack",
@@ -175,82 +282,360 @@
         "appium",
         "webdriverio",
         "selenium",
-        "api testing",
-        "performance",
+        "cypress",
+        "robot framework",
+        "automation framework",
         "tech",
         "technologies",
         "framework"
       ],
-      "answer": "Playwright, Appium and WebdriverIO, plus API, performance and AI-assisted testing.",
+      "answer": "Playwright is his main web automation tool, with Cypress, Selenium and Robot Framework alongside it, and Appium with WebDriverIO for mobile. Everything is built on page objects, fixtures and parallel runs, so suites survive redesigns instead of being rewritten.",
       "card": {
         "eyebrow": "Stack",
-        "title": "Playwright · Appium · WebdriverIO",
-        "meta": "API and performance testing, AI-assisted QA",
+        "title": "Playwright · Cypress · Appium · WebDriverIO",
+        "meta": "POM · fixtures · parallel runs · cross-browser",
         "action": "Read the articles",
         "href": "/articles"
       },
       "chips": [
-        "experience",
-        "articles"
+        "apiData",
+        "code"
       ]
     },
     {
-      "id": "experience",
-      "label": "Experience",
+      "id": "apiData",
+      "label": "APIs and data",
       "questions": [
-        "How much experience does he have?"
+        "How does he test APIs?"
       ],
       "keywords": [
-        "experience",
-        "years",
-        "senior",
-        "seniority",
-        "background",
-        "career",
-        "history",
-        "how long",
-        "14"
+        "api",
+        "apis",
+        "graphql",
+        "rest",
+        "postman",
+        "newman",
+        "swagger",
+        "rest assured",
+        "microservices",
+        "database",
+        "sql",
+        "postgres",
+        "mongo",
+        "kibana",
+        "cloudwatch"
       ],
-      "answer": "14+ years in QA across FinTech, ERP, retail, entertainment, and health and fitness.",
+      "answer": "API and integration testing is REST and GraphQL with Postman, Newman, Swagger and REST Assured. On the data side he works in SQL Server, PostgreSQL and MongoDB, and validates message-driven systems on Kafka, reading behaviour through Kibana and CloudWatch.",
       "card": {
-        "eyebrow": "Experience",
-        "title": "14+ years in QA",
-        "meta": "FinTech · ERP · retail · entertainment · health",
+        "eyebrow": "APIs and data",
+        "title": "REST · GraphQL · Kafka",
+        "meta": "Postman · Newman · SQL Server · PostgreSQL · MongoDB",
         "action": "More on About",
         "href": "/about"
       },
       "chips": [
-        "currentRole",
-        "cv"
+        "kafka",
+        "stack"
       ]
     },
     {
-      "id": "articles",
-      "label": "Articles",
+      "id": "kafka",
+      "label": "Kafka",
       "questions": [
-        "What does he write about?"
+        "Has he worked with Kafka?"
       ],
       "keywords": [
-        "articles",
-        "writes",
-        "writing",
-        "blog",
-        "posts",
-        "read",
-        "published",
-        "topics"
+        "kafka",
+        "message broker",
+        "message driven",
+        "event driven",
+        "queues",
+        "distributed systems"
       ],
-      "answer": "Practical writing on Playwright, performance testing and AI-powered QA.",
+      "answer": "Yes. At Vast Group he validated distributed, message-driven payment systems on Kafka, and watched system behaviour through Kibana and CloudWatch. That work also covered microservices and REST APIs with Postman, Swagger and Newman.",
       "card": {
-        "eyebrow": "Writing",
-        "title": "Articles",
-        "meta": "Playwright · performance · AI-powered QA",
+        "eyebrow": "Kafka",
+        "title": "Message-driven payments",
+        "meta": "Kafka · Kibana · CloudWatch · microservices",
+        "action": "More on About",
+        "href": "/about"
+      },
+      "chips": [
+        "apiData",
+        "employers"
+      ]
+    },
+    {
+      "id": "code",
+      "label": "Languages he writes",
+      "questions": [
+        "Does he know TypeScript?",
+        "Can he code?"
+      ],
+      "keywords": [
+        "typescript",
+        "javascript",
+        "python",
+        "c#",
+        "node",
+        "coding",
+        "programming",
+        "developer",
+        "writes code",
+        "language"
+      ],
+      "answer": "Yes. JavaScript and TypeScript are his day-to-day languages: this site and Touch are both Next.js and TypeScript, and his Playwright suites are TypeScript too. He also writes C# from his ERP years, SQL, and Python for his own tooling.",
+      "card": {
+        "eyebrow": "Languages",
+        "title": "TypeScript · JavaScript · C# · Python",
+        "meta": "Next.js · Playwright · Node.js · SQL",
+        "action": "See the projects",
+        "href": "/projects"
+      },
+      "chips": [
+        "stack",
+        "harness"
+      ]
+    },
+    {
+      "id": "performance",
+      "label": "Performance and security",
+      "questions": [
+        "Does he do performance testing?"
+      ],
+      "keywords": [
+        "performance",
+        "load testing",
+        "jmeter",
+        "latency",
+        "security",
+        "owasp",
+        "penetration",
+        "vulnerability"
+      ],
+      "answer": "JMeter for load profiles, and he reads tail latency rather than averages, because averages hide the requests users complain about. He also runs security scanning with OWASP checks and the Farida tool, and did that work on FinTech and health products.",
+      "card": {
+        "eyebrow": "Performance and security",
+        "title": "JMeter · OWASP · Farida",
+        "meta": "Load profiles · tail latency · security scanning",
         "action": "Read the articles",
         "href": "/articles"
       },
       "chips": [
         "stack",
-        "projects"
+        "wins"
+      ]
+    },
+    {
+      "id": "ciCd",
+      "label": "CI/CD",
+      "questions": [
+        "What does he use for CI?"
+      ],
+      "keywords": [
+        "ci",
+        "cd",
+        "ci/cd",
+        "pipeline",
+        "pipelines",
+        "github actions",
+        "gitlab",
+        "jenkins",
+        "docker",
+        "devops",
+        "quality gate",
+        "quality gates"
+      ],
+      "answer": "GitHub Actions, GitLab CI and Jenkins, with Docker in the mix. He wires quality gates into the pipeline so a failing suite blocks the release, which is where the 60% faster deployments and 90% fewer failed releases came from.",
+      "card": {
+        "eyebrow": "CI/CD",
+        "title": "GitHub Actions · GitLab CI · Jenkins",
+        "meta": "Docker · quality gates · release validation",
+        "action": "More on About",
+        "href": "/about"
+      },
+      "chips": [
+        "wins",
+        "stack"
+      ]
+    },
+    {
+      "id": "aiInQa",
+      "label": "AI in testing",
+      "questions": [
+        "How does he use AI in testing?"
+      ],
+      "keywords": [
+        "ai",
+        "artificial intelligence",
+        "llm",
+        "prompt",
+        "agentic",
+        "self healing",
+        "machine learning"
+      ],
+      "answer": "AI-assisted QA is where most of his own time goes now: test generation, test analysis, API testing and agentic workflows, with the rule that engineering judgement stays human. The QA Agent Harness is the tool he built for it, and it is what this site's writing keeps coming back to.",
+      "card": {
+        "eyebrow": "AI in QA",
+        "title": "Agentic QA workflows",
+        "meta": "Test generation · analysis · orchestration",
+        "action": "Read the articles",
+        "href": "/articles"
+      },
+      "chips": [
+        "harness",
+        "articles"
+      ]
+    },
+    {
+      "id": "wins",
+      "label": "Results",
+      "questions": [
+        "What results has he delivered?",
+        "What is his biggest achievement?"
+      ],
+      "keywords": [
+        "results",
+        "achievement",
+        "achievements",
+        "wins",
+        "impact",
+        "numbers",
+        "metrics",
+        "biggest",
+        "proud",
+        "improve",
+        "why hire",
+        "hire him",
+        "choose him"
+      ],
+      "answer": "Six numbers from his CV: 70% less regression time through automation, 95% automation coverage on the critical web and mobile journeys, 80% fewer critical production defects, 90% fewer failed releases, 60% faster deployments after wiring quality gates into CI/CD, and 5+ junior QA engineers mentored into automation.",
+      "card": {
+        "eyebrow": "Results",
+        "title": "70% faster regression, 80% fewer critical defects",
+        "meta": "95% coverage · 90% fewer failed releases · 60% faster deploys",
+        "action": "More on About",
+        "href": "/about"
+      },
+      "chips": [
+        "experience",
+        "ciCd"
+      ]
+    },
+    {
+      "id": "mentorship",
+      "label": "Mentoring",
+      "questions": [
+        "Does he lead or mentor people?"
+      ],
+      "keywords": [
+        "mentor",
+        "mentoring",
+        "mentored",
+        "lead",
+        "leads",
+        "leadership",
+        "manage",
+        "team",
+        "junior",
+        "training"
+      ],
+      "answer": "He has mentored 5+ junior QA engineers into automation, and at Back&Front he led both manual and automated testing for the retail ERP modules. At Vast Group he partnered with developers and product owners on quality metrics, acceptance criteria and test strategy.",
+      "card": {
+        "eyebrow": "Leading and mentoring",
+        "title": "5+ engineers mentored",
+        "meta": "Automation transition · test strategy · acceptance criteria",
+        "action": "More on About",
+        "href": "/about"
+      },
+      "chips": [
+        "wins",
+        "employers"
+      ]
+    },
+    {
+      "id": "certifications",
+      "label": "Certifications",
+      "questions": [
+        "What certifications does he have?"
+      ],
+      "keywords": [
+        "certification",
+        "certifications",
+        "certified",
+        "istqb",
+        "cste",
+        "secc",
+        "titda",
+        "qualification"
+      ],
+      "answer": "ISTQB Certified Tester Foundation Level, CSTE (Certified Software Tester Engineer), and a manual and automation testing certification from SECC/TITDA.",
+      "card": {
+        "eyebrow": "Certifications",
+        "title": "ISTQB CTFL · CSTE",
+        "meta": "Plus SECC/TITDA manual and automation testing",
+        "action": "Open the CV",
+        "href": "@cvUrl"
+      },
+      "chips": [
+        "education",
+        "cv"
+      ]
+    },
+    {
+      "id": "education",
+      "label": "Education",
+      "questions": [
+        "Where did he study?"
+      ],
+      "keywords": [
+        "education",
+        "degree",
+        "university",
+        "college",
+        "studied",
+        "study",
+        "bachelor",
+        "faculty"
+      ],
+      "answer": "A bachelor's degree from the Faculty of Commerce in Egypt, 2003 to 2007. Everything after that has been on the job and through certifications.",
+      "card": {
+        "eyebrow": "Education",
+        "title": "Faculty of Commerce, Egypt",
+        "meta": "Bachelor's degree · 2003 to 2007",
+        "action": "Open the CV",
+        "href": "@cvUrl"
+      },
+      "chips": [
+        "certifications",
+        "cv"
+      ]
+    },
+    {
+      "id": "spoken",
+      "label": "Languages",
+      "questions": [
+        "Does he speak English?"
+      ],
+      "keywords": [
+        "english",
+        "arabic",
+        "speak",
+        "speaks",
+        "fluent",
+        "language level"
+      ],
+      "answer": "Arabic is native and English is fluent. He works, writes and interviews in English every day, with a London team and clients across the Gulf.",
+      "card": {
+        "eyebrow": "Languages",
+        "title": "Arabic native · English fluent",
+        "meta": "Daily working language with a London team",
+        "action": "More on About",
+        "href": "/about"
+      },
+      "chips": [
+        "experience",
+        "contact"
       ]
     },
     {
@@ -268,17 +653,46 @@
         "work samples",
         "demos"
       ],
-      "answer": "Touch, the harness, this site, and a few production tools.",
+      "answer": "Touch, the marketplace he co-founded, the QA Agent Harness, this site, a FinTech payment gateway automation suite, a cross-platform mobile framework for Willma, a Playwright proof of concept and an AI Studio test generator.",
       "card": {
         "eyebrow": "Projects",
         "title": "Things he has built",
-        "meta": "Touch · harness · this site · production tools",
+        "meta": "Touch · QA Agent Harness · payment automation · mobile framework",
         "action": "See all projects",
         "href": "/projects"
       },
       "chips": [
         "touch",
         "harness"
+      ]
+    },
+    {
+      "id": "articles",
+      "label": "Articles",
+      "questions": [
+        "What does he write about?"
+      ],
+      "keywords": [
+        "articles",
+        "writes",
+        "writing",
+        "blog",
+        "posts",
+        "published",
+        "topics",
+        "til"
+      ],
+      "answer": "Practical writing on Playwright, performance testing and AI-powered QA, taken from real projects rather than textbook versions. There is also a Today I Learned feed with short, specific notes.",
+      "card": {
+        "eyebrow": "Writing",
+        "title": "Articles",
+        "meta": "Playwright · performance · AI-powered QA · TIL",
+        "action": "Read the articles",
+        "href": "/articles"
+      },
+      "chips": [
+        "stack",
+        "aiInQa"
       ]
     },
     {
@@ -293,20 +707,19 @@
         "curriculum",
         "download",
         "pdf",
-        "hire",
         "recruiter"
       ],
-      "answer": "His CV is one click away.",
+      "answer": "His CV is one click away: experience, stack and projects in one file, updated December 2026.",
       "card": {
         "eyebrow": "CV",
-        "title": "Amr Moussa — CV",
-        "meta": "Experience, stack and projects in one file",
+        "title": "Amr Moussa — CV (December 2026)",
+        "meta": "PDF · experience, stack, projects",
         "action": "Open the CV",
         "href": "@cvUrl"
       },
       "chips": [
         "contact",
-        "experience"
+        "employers"
       ]
     },
     {
@@ -323,14 +736,15 @@
         "message",
         "get in touch",
         "call",
-        "hire",
-        "available"
+        "linkedin",
+        "github",
+        "whatsapp"
       ],
-      "answer": "The contact page has his email and phone.",
+      "answer": "Email him at amro_kaza@hotmail.com. The contact page also has his phone, LinkedIn, GitHub and X.",
       "card": {
         "eyebrow": "Contact",
         "title": "Get in touch",
-        "meta": "Email and phone on the contact page",
+        "meta": "Email, phone, LinkedIn, GitHub",
         "action": "Open contact",
         "href": "/contact"
       },
@@ -338,6 +752,102 @@
         "cv",
         "currentRole"
       ]
+    }
+  ],
+  "pending": [
+    {
+      "id": "location",
+      "label": "Where he is based",
+      "questions": [
+        "Where is he based?",
+        "Is he in Egypt?"
+      ],
+      "keywords": [
+        "based",
+        "location",
+        "where is he",
+        "cairo",
+        "timezone",
+        "time zone",
+        "relocate",
+        "remote"
+      ],
+      "todo": "TODO(amr): confirm where he is based and which hours he keeps. The CV says Cairo, Egypt and the site says London, remote. Write: city, timezone, and the overlap he offers (e.g. UK hours)."
+    },
+    {
+      "id": "noticePeriod",
+      "label": "Notice period",
+      "questions": [
+        "What is his notice period?",
+        "When could he start?"
+      ],
+      "keywords": [
+        "notice",
+        "notice period",
+        "start date",
+        "when can he start",
+        "availability date"
+      ],
+      "todo": "TODO(amr): confirm his notice period and earliest start date. Write one sentence, no guessing."
+    },
+    {
+      "id": "contract",
+      "label": "Contract or full-time",
+      "questions": [
+        "Is he open to contract work?",
+        "Is he available for a contract starting in February?"
+      ],
+      "keywords": [
+        "available",
+        "availability",
+        "contract",
+        "freelance",
+        "part time",
+        "full time",
+        "open to",
+        "looking for a job",
+        "job hunting",
+        "new job",
+        "hiring"
+      ],
+      "todo": "TODO(amr): confirm whether he is open to contract, part-time or full-time only, and whether the widget may say he is looking. Today these fall through to the fallback."
+    },
+    {
+      "id": "teamSize",
+      "label": "Team size and leadership",
+      "questions": [
+        "Does he manage a team?",
+        "How big is his team?"
+      ],
+      "keywords": [
+        "team size",
+        "how many people",
+        "reports",
+        "line manage",
+        "manage a team",
+        "direct reports"
+      ],
+      "todo": "TODO(amr): confirm whether he leads people at Park Technology and how many, and whether he manages at Touch. Today the mentorship entry is the only grounded answer."
+    },
+    {
+      "id": "rates",
+      "label": "Rates",
+      "questions": [
+        "What are his rates?",
+        "What is his salary expectation?"
+      ],
+      "keywords": [
+        "rates",
+        "rate",
+        "day rate",
+        "price",
+        "budget",
+        "expectation",
+        "package",
+        "compensation",
+        "cost"
+      ],
+      "todo": "TODO(amr): confirm the rate policy: publish a range, publish a day rate, or route every money question to the call. Nothing money-related is published today."
     }
   ],
   "cvUrl": "https://drive.google.com/file/d/1tYidBkG-r6pVhq93B59tzfQmNzZ2JqVI/view"

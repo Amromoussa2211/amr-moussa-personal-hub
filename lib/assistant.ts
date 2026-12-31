@@ -16,12 +16,32 @@ export type AssistantEntry = {
   chips: string[];
 };
 
+export type AssistantReply = {
+  answer: string;
+  chips: string[];
+  card?: AssistantCard;
+};
+
+/**
+ * A question the assistant should answer but cannot yet: the facts live with Amr.
+ * These are not matched, so they fall through to the fallback until they are
+ * written up and moved into `entries`.
+ */
+export type AssistantPending = {
+  id: string;
+  label: string;
+  questions: string[];
+  keywords: string[];
+  todo: string;
+};
+
 export type AssistantContent = {
   ui: Record<string, string>;
   startChips: string[];
-  fallback: { answer: string; chips: string[] };
-  refusal: { answer: string; chips: string[]; keywords: string[] };
+  fallback: AssistantReply;
+  refusal: AssistantReply & { keywords: string[] };
   entries: AssistantEntry[];
+  pending?: AssistantPending[];
   cvUrl: string;
 };
 
